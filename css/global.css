@@ -1,0 +1,250 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: #000000;
+}
+
+
+a {
+    text-decoration: none;
+}
+
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 7%;
+    background-color: #e6b503;
+    border-bottom: 1px solid #a38518;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+
+.logo h1 {
+    font-family: 'Playfair Display';
+    color: #171717;
+    font-size: 23px;
+    line-height: 1.1;
+}
+
+
+.logo h1 span {
+    display: block;
+}
+
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+
+.menu a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #171717;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+
+.menu a:hover {
+    color: #B91C1C;
+    transform: translateY(-3px);
+}
+
+
+.rodape {
+    background-color: #6D1F2A;
+    color: white;
+    padding: 60px 7% 25px;
+}
+
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    margin-bottom: 45px;
+}
+
+
+.rodape-sobre {
+    max-width: 300px;
+}
+
+
+.rodape-sobre h2 {
+    font-family: 'Playfair Display';
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+
+.rodape-sobre p {
+    font-size: 14px;
+    color: #E8D8C3;
+}
+
+
+.rodape-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.rodape-links h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+
+.rodape-links a {
+    color: #E8D8C3;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+
+.rodape-links a:hover {
+    color: white;
+}
+
+
+
+
+.rodape hr {
+    border: none;
+    border-top: 1px solid #FFFFFF30;
+    margin-bottom: 25px;
+}
+
+
+
+.rodape-desc {
+    font-size: 13px;
+    text-align: center;
+    color: #E8D8C3;
+}
+
+
+/* responsividade */
+
+@media (max-width: 900px) {
+
+    .cabecalho {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 25px;
+        height: auto;
+    }
+
+    .menu {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .rodape-conteudo {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+
+    .cabecalho {
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .logo img {
+        width: 45px;
+        height: auto;
+    }
+
+    .logo h1 {
+        font-size: 24px;
+    }
+
+    .menu {
+        gap: 10px;
+    }
+
+    .menu a {
+        font-size: 13px;
+        padding: 5px;
+    }
+
+
+
+    .rodape {
+        padding: 35px 20px;
+    }
+
+    .rodape-conteudo {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .rodape-sobre {
+        width: 100%;
+        text-align: center;
+    }
+
+    .rodape-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .rodape-desc {
+        text-align: center;
+        font-size: 12px;
+    }
+
+}

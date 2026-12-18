@@ -25,8 +25,6 @@ img {
     max-width: 100%;
 }
 
-
-
 .banner {
     display: flex;
     align-items: center;
@@ -97,4 +95,65 @@ img {
     max-width: 550px;
     border-radius: 20px;
     object-fit: cover;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.titulo-secao span {
+    color: #8C2F39;
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.titulo-secao h2 {
+    font-size: 36px;
+    margin: 10px 0;
+    color:#a38518
+}
+
+.titulo-secao p {
+    color:black;
+    font-size: 15px;
+}
+
+.destaques {
+    padding: 80px 50px;
+}
+
+.destaques-cards {
+    display: flex;
+    gap: 25px;
+}
+
+.card-destaque {
+    width: 30%;
+    background-color: #F5EBDD;
+    padding: 30px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.card-destaque:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px #00000025;
+}
+
+.icone-destaque {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.card-destaque h3 {
+    color: #6D1F2A;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.card-destaque p {
+    font-size: 14px;
+    margin-bottom: 20px;
 }

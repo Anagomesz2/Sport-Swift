@@ -157,3 +157,23 @@ img {
     font-size: 14px;
     margin-bottom: 20px;
 }
+
+.treinamento-personalizado {
+    background-image: linear-gradient(#F5EBDD99, #F5EBDD99), url('../img/esteiras.png');
+    background-size: cover;
+    background-position: center;
+    background-color: #F5EBDD;
+    padding: 70px 50px;
+}
+
+.treinamento-titulo h2 {
+    color: #6D1F2A;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.treinamento-titulo span {
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 15px;
+}
